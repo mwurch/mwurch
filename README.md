@@ -22,7 +22,8 @@
 
 I learn by building things from scratch. Rather than wiring libraries together, I've reimplemented
 the pieces underneath them — an **HTTP/1.1 server**, a **Unix shell**, and the **C standard library**
-are all in the repositories below. That foundation now runs upward into TypeScript, React and Go.
+are all in the repositories below. I also work with TypeScript and React,
+and I'm currently learning Go.
 
 > **What is 42?** A tuition-free engineering program with no lectures and no teachers. Everything is
 > learned by building real projects from zero, reviewed by peers. Admission is through a
@@ -30,7 +31,7 @@ are all in the repositories below. That foundation now runs upward into TypeScri
 
 ## 🚀 Featured work
 
-A shipped mobile app, and systems work written from scratch — the projects below the first one
+A mobile app, and systems work written from scratch — the projects below the first one
 use no frameworks, no libraries and no scaffolding.
 
 | Project | What it does | Built with |
